@@ -1,0 +1,16 @@
+{
+  "version": "mhp3rd_hd",
+  "game": "Monster Hunter Portable 3rd HD Ver. (PSP)",
+  "arch": "mips",
+  "endian": "little",
+  "encrypted_eboot_size": 2274224,
+  "encrypted_eboot_sha256": "79e25f3512d56e0f7bf5c48351d7d0d255269675ffc8811ac5599322bb66945e",
+  "decrypted_elf_sha256": null,
+  "sections": {},
+  "progress_categories": [
+    { "id": "main", "name": "Main (EBOOT.ELF)" },
+    { "id": "ovl", "name": "Overlays" },
+    { "id": "sdk", "name": "PSP SDK" }
+  ],
+  "units": []
+}
