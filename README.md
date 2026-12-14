@@ -1,5 +1,8 @@
 # mhp3rd-decomp
 
+[![Discord](https://img.shields.io/badge/Discord-Monster%20Hunter%20Decompilers-5865F2?logo=discord&logoColor=white)](https://discord.gg/cnmgaar4v)
+[![ByteMatch](https://img.shields.io/badge/ByteMatch-Progress-10b981)](https://bytematch.dev/LESISTIUS-MH/mhp3rd-decomp)
+
 An open-source, clean-room **matching C/C++ decompilation** project for **Monster Hunter Portable 3rd HD Ver.** (PSP ISO / PS3 HD Remaster).
 
 > **Legal / Clean-Room Policy:** This repository contains **zero** copyrighted Capcom assets, ISOs, `EBOOT.BIN`, or decrypted `EBOOT.ELF` binaries. Contributors must supply their own legally dumped MHP3rd HD binary.
